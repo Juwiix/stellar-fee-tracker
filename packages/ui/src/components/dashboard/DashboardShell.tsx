@@ -113,6 +113,10 @@ export function DashboardShell({ initialData }: Props) {
     return (
       <div className="min-h-screen bg-bg-base grid-bg">
         <TopBar lastUpdated={lastUpdated} isRefreshing={true} onRefresh={() => {}} />
+        <main className="max-w-[1400px] mx-auto px-4 py-6 space-y-6" aria-busy="true">
+          <p role="status" className="sr-only">
+            Loading fee data
+          </p>
         <main
           className="max-w-[1400px] mx-auto px-4 py-6 space-y-6"
           aria-busy="true"
